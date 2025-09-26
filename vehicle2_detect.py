@@ -99,7 +99,8 @@ if len(history) > 5:
 
     if cv2.waitKey(1) & 0xFF == ord("q"):
         break
-
+#Last 3 lines are there below this line
 cap.release()
 out.release()
 cv2.destroyAllWindows()
+
